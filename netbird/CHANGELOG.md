@@ -1,5 +1,19 @@
 # Changelog
 
+## [0.84.1.1] - 2026-12-04
+
+### Fixed
+- Stop passing the removed `--admin-url` flag to `netbird up`. NetBird removed it in v0.84.0, so the client exited and the add-on restarted in a loop once the binary reached 0.84.
+
+### Changed
+- Dropped the `admin_url` option (no longer supported by NetBird)
+- Added the `preshared_key` option
+- Redact the setup key and preshared key (and secret-named `env_vars`) in the add-on log
+- Stop passing the deprecated `--enable-rosenpass=false` on every start
+
+### Fork notes
+- Kept `hostname` as free text (`str?`) instead of upstream's strict hostname pattern
+
 ## [v0.84.1] - 2026-12-01
 
 ### Changed
