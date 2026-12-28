@@ -1,5 +1,10 @@
 # Changelog
 
+## [0.86.1.1] - 2026-12-28
+
+### Changed
+- Use the `app_config` map type instead of the legacy `addon_config` (same `/config` mount, same stored data) to clear the Home Assistant Supervisor deprecation warning
+
 ## [v0.86.1] - 2026-12-28
 
 ### Changed
